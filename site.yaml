@@ -4,8 +4,8 @@ brand: ATLAS
 icon: images/icons/atlas.svg
 index: OVOS Atlas – the OpenVoiceOS ecosystem, made from the code
 description: "OVOS Atlas: every OpenVoiceOS repo and the community's skills and plugins – their bus messages, settings and how they fit together, read from the code every night."
-url: https://emkay.ai/ovos-atlas/
-repo: emkay-voice/ovos-atlas
+url: https://emkay.ai/atlas/
+repo: emkay-voice/atlas
 made_by: emkay-voice
 back:
   - ["https://andlo.github.io/ovos-klondike-mercantile/", "→ OVOS Klondike Mercantile"]

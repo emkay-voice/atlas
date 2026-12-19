@@ -1,11 +1,11 @@
 # How it is made
 
 Every night at a quarter to five (Danish time), a GitHub Action in
-[emkay-voice/ovos-atlas](https://github.com/emkay-voice/ovos-atlas) does three things:
+[emkay-voice/atlas](https://github.com/emkay-voice/atlas) does three things:
 
 1. **Finds the repos.** Every repo of OpenVoiceOS and emkay-voice that isn't archived, and every
    repo [OVOS Klondike Mercantile](https://andlo.github.io/ovos-klondike-mercantile/) lists –
-   the list is in [`sources.yaml`](https://github.com/emkay-voice/ovos-atlas/blob/main/sources.yaml).
+   the list is in [`sources.yaml`](https://github.com/emkay-voice/atlas/blob/main/sources.yaml).
 2. **Reads them.** A shallow copy of each repo's default branch is read by a scanner. It reads
    the code as text and as Python's own syntax tree – **it never runs, installs or imports any
    of it**.

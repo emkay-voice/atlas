@@ -1,6 +1,6 @@
 # Read the OpenVoiceOS ecosystem (OpenVoiceOS, emkay-voice and every repo OVOS Klondike Mercantile
 # lists) with the technical manual's tools, make OVOS Atlas from it and publish it with GitHub Pages,
-# where emkay.ai/ovos-atlas/ serves it. Every night, so the pages say what the code says that day,
+# where emkay.ai/atlas/ serves it. Every night, so the pages say what the code says that day,
 # and on every push to main. The atlas opens no issues anywhere.
 name: pages
 on:

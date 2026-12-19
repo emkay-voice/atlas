@@ -23,7 +23,7 @@ has the whole checklist, and how it decides what kind of component a repo is. Th
 Klondike lists a repo, it is in the atlas too.
 
 If your repo is part of OVOS but neither is right for it, open an issue in
-[emkay-voice/ovos-atlas](https://github.com/emkay-voice/ovos-atlas/issues) and it can be added
+[emkay-voice/atlas](https://github.com/emkay-voice/atlas/issues) and it can be added
 by hand in `sources.yaml`.
 
 ## Making its page good
@@ -47,5 +47,5 @@ listed as such; `docs/bus.yaml` can say what it becomes.
 ## Leaving it out
 
 If you'd rather your repo isn't in the atlas, archive it, take the topic off, or open an issue
-in [emkay-voice/ovos-atlas](https://github.com/emkay-voice/ovos-atlas/issues) – it goes on the
+in [emkay-voice/atlas](https://github.com/emkay-voice/atlas/issues) – it goes on the
 `skip` list in `sources.yaml` the same day.
