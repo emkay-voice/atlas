@@ -1,0 +1,35 @@
+# How OVOS Atlas speaks of itself on its pages (the technical manual's tools/build.py reads this).
+title: OVOS Atlas
+brand: ATLAS
+icon: images/icons/atlas.svg
+index: OVOS Atlas – the OpenVoiceOS ecosystem, made from the code
+description: "OVOS Atlas: every OpenVoiceOS repo and the community's skills and plugins – their bus messages, settings and how they fit together, read from the code every night."
+url: https://emkay.ai/ovos-atlas/
+repo: emkay-voice/ovos-atlas
+made_by: emkay-voice
+back:
+  - ["https://andlo.github.io/ovos-klondike-mercantile/", "→ OVOS Klondike Mercantile"]
+  - ["../technical-manual/", "→ Emkay's technical manual"]
+  - ["../", "← emkay.ai"]
+family: the ecosystem
+the_family: the OpenVoiceOS ecosystem
+doc: docs/bus.yaml or the message spec
+bus_from: "OpenVoiceOS' <a href=\"https://openvoiceos.github.io/message_spec/\">message spec</a> and the repos' own <code>docs/bus.yaml</code>"
+config_from: the repos ship
+outside: false
+group: owner
+owners:
+  OpenVoiceOS: OpenVoiceOS
+  emkay-voice: Emkay (emkay-voice)
+deeper:
+  emkay-voice: "https://emkay.ai/technical-manual/c-{name}.html"
+storage: atlas-wide
+health_intro: >-
+  <p>Where the code, OpenVoiceOS' <a href="https://openvoiceos.github.io/message_spec/">message spec</a>
+  and the repos' own <code>docs/bus.yaml</code> don't agree, and messages that are sent with nobody in the
+  whole ecosystem listening – or listened for with nobody sending them. Nothing here is a verdict: a message
+  can be meant for something outside the ecosystem, or its name built while running. It is a list to look
+  at. The atlas opens no issues in anyone's repos; if you maintain one of them, this page is yours to use.
+  How to describe a repo's messages is in <a href="04-docs-bus-yaml.html">docs/bus.yaml</a>.</p>
+no_code: only described – not seen in the code
+in: in the atlas

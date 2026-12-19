@@ -1,0 +1,50 @@
+# The repos OVOS Atlas is made from (the technical manual's tools/scan.py, with MANUAL_ROOT here).
+
+# Every repo in these orgs that isn't archived.
+orgs:
+  - OpenVoiceOS
+  - emkay-voice
+
+# Every repo OVOS Klondike Mercantile lists (the GitHub-wide list of OVOS skills and plugins),
+# not archived and not already read above: the community's skills, plugins and GUIs.
+klondike: https://raw.githubusercontent.com/andlo/ovos-klondike-mercantile/main/docs/skills.json
+
+# OpenVoiceOS' message spec: what its messages are and do. A page describes the repo named here,
+# and every message it names has its description, whoever sends it.
+spec:
+  repo: OpenVoiceOS/message_spec
+  site: https://openvoiceos.github.io/message_spec/
+  pages:
+    ovos_core.md: ovos-core
+    ovos_audio.md: ovos-audio
+    dinkum.md: ovos-dinkum-listener
+    skills.md: ovos-workshop
+    gui.md: ovos-gui
+    persona.md: ovos-persona
+    utils.md: ovos-bus-client
+    opm.md: ovos-plugin-manager
+    ovos_PHAL_plugin_system.md: ovos-PHAL-plugin-system
+    PHAL_alsa.md: ovos-PHAL-plugin-alsa
+    phal_connectivity.md: ovos-PHAL-plugin-connectivity-events
+    PHAL_nm.md: ovos-PHAL-plugin-network-manager
+    phal_ipgeo.md: ovos-PHAL-plugin-ipgeo
+    PHAL_oauth.md: ovos-PHAL-plugin-oauth
+    phal_wallpaper.md: ovos-PHAL-plugin-wallpaper-manager
+    phal_mk1.md: ovos-PHAL-plugin-mk1
+    ggwave.md: ovos-audio-transformer-plugin-ggwave
+
+# Left out: no code to read (data, models, images, websites).
+skip:
+  - .github
+  - padatious_cache
+  - ovos-ww-community-dataset
+  - ovos-datasets
+  - ovos_assets
+  - ovos-blogs
+  - media
+  - emkay-capsule
+  - message_spec
+
+# Repos bigger than this (images, kernels, datasets) are left out: they are no code to read,
+# and would fill the disk.
+max_mb: 300
