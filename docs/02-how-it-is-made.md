@@ -151,6 +151,25 @@ words are left out. Which skill answers such a sentence then depends on the pipe
 The settings come with a still picture of their control-panel page. The dependencies can be unfolded
 step by step, both what it is built on and what is built on it.
 
+## Released
+
+Whether a package is on PyPI, and its newest stable and pre-release, come from
+[OVOS Klondike Mercantile](https://emkay.ai/klondike/), which asks PyPI about every package it lists
+every three hours. PyPI itself is only asked about the packages Klondike doesn't list. Next to the
+version in today's code, that shows whether the code is released or waits for a release.
+
+## The ecosystem
+
+[The ecosystem](ecosystem.html) looks at everything at once:
+
+- intents in different skills that match the same sentence
+- what each OVOS channel installs, and what is *held back* (the range lets today's version in, but its
+  requirements don't fit the channel's pins, so pip takes an older release) or *ahead*
+- how far each OpenVoiceOS specification has come from the Mycroft-era names
+- message data keys that don't match their description
+- how much of the skills each language covers
+- the numbers night by night
+
 ## Night by night
 
 Each build keeps a short snapshot of every repo and compares it with the night before. It notes new and
