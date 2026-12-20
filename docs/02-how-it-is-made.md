@@ -106,9 +106,25 @@ is left, with the version range it gets; the same choice is on the
 is made (a force layout: lines pull, points push each other away, each family is drawn to its
 own side), so the page only draws it.
 
+## Following a sentence
+
+Above the map you can write a sentence – *what time is it* – or pick one of the examples, and the
+map plays its way through OpenVoiceOS step by step: the wake word and VAD in the listener, speech
+to text, over the bus to ovos-core, the pipeline plugins in their order, the skill that takes it,
+its answer to ovos-audio, text to speech, and the end-marker. Each step names its bus messages,
+linked to their pages.
+
+**It is a simulation, made from what the atlas has read – no OpenVoiceOS runs.** The plugins are
+the defaults in ovos-config's `mycroft.conf`, the pipeline order is each channel's (from
+[OVOS Klondike Mercantile](https://emkay.ai/klondike/)'s channel tests, testing unless you pick
+another), and which skill answers is a word match between your sentence and up to 25 of each
+English intent's own sentences (expanded with ovos-spec-tools). OVOS' real matchers, padatious and
+adapt, decide differently in the details, so the panel shows the closest guesses with their score.
+A real OVOS would never have every skill installed anyway.
+
 ## Data for other tools
 
 [`family.json`](family.json) holds every message, component and setting in short – what the
 pop-ups say. A tool, an editor or a skill can fetch it and explain OVOS without the network
-once it has a copy. [`search.json`](search.json) is the search index, [`universe.json`](universe.json) the map and
+once it has a copy. [`search.json`](search.json) is the search index, [`universe.json`](universe.json) the map, [`sim.json`](sim.json) what following a sentence needs, and
 [`repos.json`](repos.json) the page of each repo (owner/repo → page).

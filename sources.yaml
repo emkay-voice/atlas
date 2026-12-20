@@ -53,3 +53,5 @@ max_mb: 300
 channels:
   url: https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-{channel}.txt
   names: [stable, testing, alpha]
+  # each channel's pipeline order, for following a sentence on the map (Klondike's channel tests)
+  pipeline: https://emkay.ai/klondike/compat/klondike-mycroft-{channel}.json
