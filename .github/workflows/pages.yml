@@ -29,7 +29,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install markdown pyyaml
+      # numpy lays out the map; ovos-spec-tools gives language tags, expand() and ovos-spec-lint for locale/
+      - run: pip install markdown pyyaml numpy && pip install --pre ovos-spec-tools
       - name: Read the repos
         env:
           GH_TOKEN: ${{ github.token }}

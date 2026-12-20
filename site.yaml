@@ -33,3 +33,4 @@ health_intro: >-
   How to describe a repo's messages is in <a href="04-docs-bus-yaml.html">docs/bus.yaml</a>.</p>
 no_code: only described – not seen in the code
 in: in the atlas
+universe: true

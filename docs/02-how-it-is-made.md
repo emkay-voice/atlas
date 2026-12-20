@@ -20,11 +20,12 @@ next to it – are the only ones a person writes.
 |---|---|
 | package, version, licence, dependencies | `pyproject.toml` or `setup.py` |
 | the kind of component (skill, TTS plugin, PHAL plugin, …) | its entry points – the same thing `ovos-plugin-manager` looks at |
-| bus messages sent and heard | the Python code (its syntax tree) and JavaScript |
+| bus messages sent and heard | the Python code (its syntax tree) and JavaScript – also `SpecMessage.SPEAK` and the like |
+| the `ovos.*` topics OpenVoiceOS' specifications define, the spec clause of each, and their old Mycroft-era names | [ovos-spec-tools](https://github.com/OpenVoiceOS/ovos-spec-tools)' `SpecMessage` and `MIGRATION_MAP` |
 | what each message is for, and its data | the repo's own [`docs/bus.yaml`](04-docs-bus-yaml.html), then OpenVoiceOS' [message spec](https://openvoiceos.github.io/message_spec/) |
 | settings a user can change | `settingsmeta.json`, `controlpanel.json` |
 | settings read without a field | `self.settings.get(…)` and `self.settings[…]` in the code |
-| intents, vocabularies, dialogs, languages | `locale/` |
+| intents, vocabularies, dialogs, languages | `locale/` – languages as standard tags (`en-us` and `en-US` are one), how many sentences each English intent expands to, and what `ovos-spec-lint` finds, all with ovos-spec-tools |
 | where its texts are translated | [OVOS Localize](https://openvoiceos.github.io/ovos-localize/)' own list |
 | configuration shipped | `mycroft.conf` files in the repo |
 
@@ -42,9 +43,19 @@ A message's description is taken from the first of these that has one:
 2. **OpenVoiceOS' message spec.** A page there describes one repo – `ovos_core.md` is
    ovos-core, `skills.md` is ovos-workshop – and {{from_spec}} repos are described that way. A
    message a page names has that description wherever it is used.
-3. **Nothing.** The message still shows, with who sends it, who hears it and where in the code.
+3. **ovos-spec-tools.** Each topic the specifications define has a comment there that says what
+   it is for, and the clause that defines it (*OVOS-PIPELINE-1 §9.6*) is on the message's page.
+4. **Nothing.** The message still shows, with who sends it, who hears it and where in the code.
 
 Of the {{messages}} messages, {{described_msgs}} have a description tonight.
+
+## One message, two names
+
+OpenVoiceOS is moving its messages from the Mycroft-era names (`speak`,
+`recognizer_loop:utterance`) to `ovos.*` names (`ovos.utterance.speak`, `ovos.utterance.handle`).
+While that goes on, `ovos-bus-client` sends a message under both names, so a skill that sends
+`speak` is heard by an `ovos-audio` that listens for `ovos.utterance.speak`. The atlas does the
+same: a message's page says its other name, and who sends and hears it counts both.
 
 ## What the code can't say
 
@@ -69,11 +80,32 @@ When everything is read, the atlas compares:
   Some are meant for something outside the ecosystem (a phone app, Home Assistant); some are
   leftovers.
 
+- **`locale/` with the specs.** `ovos-spec-lint` checks every repo's `locale/` against
+  OVOS-INTENT-1 and OVOS-INTENT-2: templates that don't parse, file names, slots that don't
+  match. Each finding names the clause it breaks.
+
 Everything is on the [Health](health.html) page, per repo. The atlas opens no issues
 anywhere: it is a list for maintainers to use if they want to.
+
+## The map
+
+The map on the [front page](index.html) is every repo as a point, coloured by its family –
+skills, pipeline, OCP and media, speech, PHAL and home, persona, GUI, libraries, apps. Three
+kinds of lines join them:
+
+- **bus messages** – the two send each other messages (thicker for more of them)
+- **runs in** – a plugin runs inside a service: a skill in ovos-core, a TTS plugin in
+  ovos-audio, a wake word in ovos-dinkum-listener, a PHAL plugin in ovos-PHAL. This is what
+  the atlas knows about OpenVoiceOS, not something read from the code.
+- **built on** – one depends on the other (`pyproject.toml`)
+
+The ringed points are the services and core libraries. The layout is worked out when the atlas
+is made (a force layout: lines pull, points push each other away, each family is drawn to its
+own side), so the page only draws it.
 
 ## Data for other tools
 
 [`family.json`](family.json) holds every message, component and setting in short – what the
 pop-ups say. A tool, an editor or a skill can fetch it and explain OVOS without the network
-once it has a copy. [`search.json`](search.json) is the search index.
+once it has a copy. [`search.json`](search.json) is the search index, [`universe.json`](universe.json) the map and
+[`repos.json`](repos.json) the page of each repo (owner/repo → page).
