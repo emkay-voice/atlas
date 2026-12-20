@@ -123,9 +123,48 @@ does), unfolded in your browser. OVOS' real matchers, padatious and
 adapt, decide differently in the details, so the panel shows the closest guesses with their score.
 A real OVOS would never have every skill installed anyway.
 
+## Each repo's page
+
+A card at the top shows the repo at a glance. Each tile leads to the section that says more:
+
+- its Health and ovos-spec-lint
+- the old names it still has to move
+- whether it has a `docs/bus.yaml`
+- whether other skills share its sentences
+- its languages
+- the three OVOS channels
+- its last commit
+
+**On OpenVoiceOS' channels** compares today's version with the range each channel installs: inside it, newer
+(the channel has not caught up) or older. It also checks whether what the repo asks for in
+`pyproject.toml` fits the versions that channel pins. This check reads the version numbers only;
+nothing is installed. Code on `main` often needs newer libraries than stable has, so that is shown as
+waiting, not as an error.
+
+**Moving to the ovos.\* names** lists the Mycroft-era names it still sends or hears, with their new
+names from ovos-spec-tools' migration map.
+
+**What you can say to it** unfolds each English intent into its sentences. When another skill has the
+very same sentence, it names the skill. Slots count as alike, and sentences with fewer than two real
+words are left out. Which skill answers such a sentence then depends on the pipeline.
+
+The settings come with a still picture of their control-panel page. The dependencies can be unfolded
+step by step, both what it is built on and what is built on it.
+
+## Night by night
+
+Each build keeps a short snapshot of every repo and compares it with the night before. It notes new and
+gone repos, versions, the messages they send and hear, Health, lint, old names, dependencies,
+channels and languages. [Changes](changes.html) shows the last 60 nights, and each repo's page shows
+its own.
+
+There are Atom feeds for [everything](feeds/all.xml), one for each owner and one for each repo, linked
+from its page. A ☆ on a repo's page keeps it in your browser, with no account and nothing sent anywhere,
+and the front page then shows what changed in your repos since your last visit.
+
 ## Data for other tools
 
 [`family.json`](family.json) holds every message, component and setting in short – what the
 pop-ups say. A tool, an editor or a skill can fetch it and explain OVOS without the network
 once it has a copy. [`search.json`](search.json) is the search index, [`universe.json`](universe.json) the map, [`sim.json`](sim.json) what following a sentence needs, and
-[`repos.json`](repos.json) the page of each repo (owner/repo → page).
+[`repos.json`](repos.json) the page of each repo (owner/repo → page), and [`data/changes.json`](data/changes.json), [`data/stats.json`](data/stats.json) and [`data/snapshot.json`](data/snapshot.json) the nights.
