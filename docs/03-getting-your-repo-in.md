@@ -7,7 +7,7 @@ GitHub name. A repo is in the atlas when it is
 
 - **in the [OpenVoiceOS](https://github.com/OpenVoiceOS) or [emkay-voice](https://github.com/emkay-voice)
   organisation** and not archived, or
-- **listed by [OVOS Klondike Mercantile](https://andlo.github.io/ovos-klondike-mercantile/)**,
+- **listed by [OVOS Klondike Mercantile](https://emkay.ai/klondike/)**,
   the GitHub-wide directory of OVOS skills and plugins, and not archived.
 
 ## Getting on Klondike
@@ -18,7 +18,7 @@ Klondike finds repos on its own, every night, in two ways:
 2. **The topic `ovos` or `openvoiceos`** on the repo (on GitHub: the ⚙ next to *About*).
 
 The topic is the easy way for anything that isn't a skill: a plugin, a GUI, a library, a
-tool. Klondike's page [for maintainers](https://andlo.github.io/ovos-klondike-mercantile/for-maintainers.html)
+tool. Klondike's page [for maintainers](https://emkay.ai/klondike/for-maintainers.html)
 has the whole checklist, and how it decides what kind of component a repo is. The night after
 Klondike lists a repo, it is in the atlas too.
 

@@ -7,7 +7,7 @@ orgs:
 
 # Every repo OVOS Klondike Mercantile lists (the GitHub-wide list of OVOS skills and plugins),
 # not archived and not already read above: the community's skills, plugins and GUIs.
-klondike: https://raw.githubusercontent.com/andlo/ovos-klondike-mercantile/main/docs/skills.json
+klondike: https://raw.githubusercontent.com/emkay-voice/klondike/main/docs/skills.json
 
 # OpenVoiceOS' message spec: what its messages are and do. A page describes the repo named here,
 # and every message it names has its description, whoever sends it.

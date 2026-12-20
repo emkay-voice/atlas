@@ -18,7 +18,7 @@ Tonight: **{{repos}} repos** from **{{owners}} owners**.
 - **Every repo of [Emkay](https://github.com/emkay-voice)**, OVOS running in a browser and on
   a home server. Emkay's own [technical manual](https://emkay.ai/technical-manual/) goes
   deeper into those; their pages here link to it.
-- **Every repo [OVOS Klondike Mercantile](https://andlo.github.io/ovos-klondike-mercantile/)
+- **Every repo [OVOS Klondike Mercantile](https://emkay.ai/klondike/)
   lists** – the GitHub-wide directory of OVOS skills and plugins – from the rest of the
   community: OscillateLabs (visage), HiveMind, Neon, smartgic and every single developer who
   has made something for OVOS.
@@ -28,7 +28,7 @@ namespaces, and offer **{{settings}} settings**.
 
 ## Atlas and Klondike
 
-The two belong together. [Klondike](https://andlo.github.io/ovos-klondike-mercantile/) tells
+The two belong together. [Klondike](https://emkay.ai/klondike/) tells
 you **what exists** and whether it can be installed: a shop window of everything OVOS. The
 atlas tells you **how it fits together**: who sends what to whom, what a message carries, what
 breaks if a message changes name. Klondike is where you go to find a skill; the atlas is

@@ -8,7 +8,7 @@ url: https://emkay.ai/atlas/
 repo: emkay-voice/atlas
 made_by: emkay-voice
 back:
-  - ["https://andlo.github.io/ovos-klondike-mercantile/", "→ OVOS Klondike Mercantile"]
+  - ["https://emkay.ai/klondike/", "→ OVOS Klondike Mercantile"]
   - ["../technical-manual/", "→ Emkay's technical manual"]
   - ["../", "← emkay.ai"]
 family: the ecosystem
