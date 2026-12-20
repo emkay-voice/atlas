@@ -28,6 +28,7 @@ next to it – are the only ones a person writes.
 | intents, vocabularies, dialogs, languages | `locale/` – languages as standard tags (`en-us` and `en-US` are one), how many sentences each English intent expands to, and what `ovos-spec-lint` finds, all with ovos-spec-tools |
 | where its texts are translated | [OVOS Localize](https://openvoiceos.github.io/ovos-localize/)' own list |
 | configuration shipped | `mycroft.conf` files in the repo |
+| what OpenVoiceOS' **stable**, **testing** and **alpha** channels install of it | the installer's constraints files in [OpenVoiceOS/OpenVoiceOS](https://github.com/OpenVoiceOS/OpenVoiceOS) (`constraints-stable.txt` …) |
 
 Every message on a component's page links to the line of code it was found in, at the
 commit that was read. **Hold the mouse over the link** and the lines around it show, as in an
@@ -99,7 +100,9 @@ kinds of lines join them:
   the atlas knows about OpenVoiceOS, not something read from the code.
 - **built on** – one depends on the other (`pyproject.toml`)
 
-The ringed points are the services and core libraries. The layout is worked out when the atlas
+Choose a channel above the map – *as OVOS stable installs it* – and only what that channel installs
+is left, with the version range it gets; the same choice is on the
+[components](components.html#channel=stable) page. The ringed points are the services and core libraries. The layout is worked out when the atlas
 is made (a force layout: lines pull, points push each other away, each family is drawn to its
 own side), so the page only draws it.
 

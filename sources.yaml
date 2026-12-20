@@ -48,3 +48,8 @@ skip:
 # Repos bigger than this (images, kernels, datasets) are left out: they are no code to read,
 # and would fill the disk.
 max_mb: 300
+
+# OpenVoiceOS' release channels: what an install on each channel gets (the installer's constraints files)
+channels:
+  url: https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-{channel}.txt
+  names: [stable, testing, alpha]
