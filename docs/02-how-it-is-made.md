@@ -202,6 +202,25 @@ and the front page then shows what changed in your repos since your last visit.
 
 ## Data for other tools
 
+[`api/`](api/index.json) is the atlas as JSON, remade every night:
+
+- [`api/repos.json`](api/repos.json) has every repo in short.
+- `api/repos/<name>.json` has all the atlas knows about one repo.
+- There are also [`api/messages.json`](api/messages.json), [`api/channels.json`](api/channels.json) and
+  [`api/changes.json`](api/changes.json).
+
+Each repo also has [shields.io](https://shields.io) badges for its health, its OVOS channels and PyPI. Its
+page has the markdown under *Badges for its README*.
+
+[ovos-prospector](https://github.com/emkay-voice/ovos-prospector) brings the atlas and
+[OVOS Klondike Mercantile](https://emkay.ai/klondike/) together as answers. You can use it as an MCP
+server (`pip install "ovos-prospector[mcp]"`), from Python, or by voice through
+[ovos-skill-prospector](https://github.com/emkay-voice/ovos-skill-prospector). It answers which skill
+would take a sentence, which OVOS channel a device's packages belong to, how a skill is doing and what
+is new. Klondike's cards show what the atlas read too.
+
+The older files are still there:
+
 [`family.json`](family.json) holds every message, component and setting in short – what the
 pop-ups say. A tool, an editor or a skill can fetch it and explain OVOS without the network
 once it has a copy. [`search.json`](search.json) is the search index, [`universe.json`](universe.json) the map, [`sim.json`](sim.json) what following a sentence needs, and
