@@ -117,8 +117,9 @@ linked to their pages.
 **It is a simulation, made from what the atlas has read – no OpenVoiceOS runs.** The plugins are
 the defaults in ovos-config's `mycroft.conf`, the pipeline order is each channel's (from
 [OVOS Klondike Mercantile](https://emkay.ai/klondike/)'s channel tests, testing unless you pick
-another), and which skill answers is a word match between your sentence and up to 25 of each
-English intent's own sentences (expanded with ovos-spec-tools). OVOS' real matchers, padatious and
+another), and which skill answers is a word match between your sentence and every sentence each English
+intent's own `.intent` templates unfold to (`(a|b)`, `[maybe]`, `{slot}`, as ovos-spec-tools' expand
+does), unfolded in your browser. OVOS' real matchers, padatious and
 adapt, decide differently in the details, so the panel shows the closest guesses with their score.
 A real OVOS would never have every skill installed anyway.
 
