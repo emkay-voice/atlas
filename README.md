@@ -21,6 +21,8 @@ Made from the code {{made}}.
 
 ## Where to start
 
+- **[The map](https://emkay.ai/atlas/)** – every repo as a point, joined by the messages between them, with
+  *Follow a sentence*: how something you say would go through OpenVoiceOS, in your own language.
 - **[Components](https://emkay.ai/atlas/components.html)** – every repo, grouped by who makes it. A repo's page
   has its package, its kind of plugin, its settings, the messages it sends and hears, and a
   diagram of who it talks to.
@@ -30,6 +32,9 @@ Made from the code {{made}}.
 - **[Health](https://emkay.ai/atlas/health.html)** – where the code and the descriptions don't agree, and messages
   nobody listens to: tonight **{{nobody_listens}}** sent with no listener, and
   **{{spec_stale}}** in the message spec that no code uses any more.
+- **[The ecosystem](https://emkay.ai/atlas/ecosystem.html)** – skills that share sentences, what each OVOS
+  channel installs and holds back, how far the move to the specifications has come, the languages.
+- **[Changes](https://emkay.ai/atlas/changes.html)** – what changed, night by night, with feeds and a ☆ watch list.
 - **[Search](https://emkay.ai/atlas/search.html)** – a message, a repo, a setting or a word.
 
 ## Read more
