@@ -123,6 +123,25 @@ does), unfolded in your browser. OVOS' real matchers, padatious and
 adapt, decide differently in the details, so the panel shows the closest guesses with their score.
 A real OVOS would never have every skill installed anyway.
 
+You can follow a sentence in every language that has at least a fifth as many intents as English, which
+is most of the larger languages and the Nordic ones. The atlas picks your browser's language when it has it.
+The skills' own templates in that language are fetched when you pick it, and the picker shows how much of
+the skills each language covers. A language that has come less far sends more sentences on to common
+query or the fallback, which tells you how far its translation has come.
+
+Everything that decides the outcome comes from that language's own data:
+
+- The small words that say little about which skill is meant ("the", "jeg", "mig") are counted from
+  its templates.
+- "Stop" is judged by ovos-core's stop sentences in that language, and "play" by the OCP plugin's play
+  sentences.
+- Only the question words that send a sentence to common query come from a small table. In a language
+  not in the table, a sentence ending in "?" counts as a question.
+- 🎲 takes a sentence from that language's own skills.
+
+**Compare with a channel** follows the same sentence on a second OVOS channel. It shows the two pipelines
+side by side and who takes the sentence on each.
+
 ## Each repo's page
 
 A card at the top shows the repo at a glance. Each tile leads to the section that says more:
