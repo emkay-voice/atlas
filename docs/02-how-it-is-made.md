@@ -112,6 +112,20 @@ is left, with the version range it gets; the same choice is on the
 is made (a force layout: lines pull, points push each other away, each family is drawn to its
 own side), so the page only draws it.
 
+## A map of some of it
+
+A link can ask the map for some of the repos only. Another project can link to the atlas this way,
+to show what is in it, without the atlas knowing anything about that project:
+
+- `#only=a,b,c` names the repos, by repo or package name (`ovos-core[skills-essential]` is `ovos-core`).
+- `#set=<url>` reads them from a JSON file instead: `{"title": "…", "only": ["…", "…"]}`.
+- `#title=` gives the map a heading. It is shown as text.
+- `&bare=1` shows the map alone, without the atlas' menu, for a page that opens it inside itself.
+
+The map then shows those repos, the services they run in, and the OpenVoiceOS services they talk with.
+*Following a sentence* only matches the skills the link picked. A line above the map says how many
+repos the link picked and leads back to the whole atlas.
+
 ## Following a sentence
 
 Above the map you can write a sentence – *what time is it* – or pick one of the examples, and the
