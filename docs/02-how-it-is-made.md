@@ -122,6 +122,11 @@ to show what is in it, without the atlas knowing anything about that project:
 - `#title=` gives the map a heading. It is shown as text.
 - `&bare=1` shows the map alone, without the atlas' menu, for a page that opens it inside itself.
 
+- `#turn=` plays a real sentence instead of a simulated one: an OpenVoiceOS with
+  [ovos-xray](https://github.com/emkay-voice/ovos-xray) sends its `ovos.xray.turn` (the JSON, base64url).
+  The map then shows that device's pipeline, the stage that took the sentence and how sure it was, the
+  skill that answered and what it said.
+
 The map then shows those repos, the services they run in, and the OpenVoiceOS services they talk with.
 *Following a sentence* only matches the skills the link picked. A line above the map says how many
 repos the link picked and leads back to the whole atlas.
