@@ -33,9 +33,13 @@ Made from the code {{made}}.
   nobody listens to: tonight **{{nobody_listens}}** sent with no listener, and
   **{{spec_stale}}** in the message spec that no code uses any more.
 - **[The ecosystem](https://emkay.ai/atlas/ecosystem.html)** – skills that share sentences, what each OVOS
-  channel installs and holds back, how far the move to the specifications has come, the languages.
+  channel installs and holds back, which repos are ready for the specifications' `ovos.*` message names,
+  the languages.
 - **[Changes](https://emkay.ai/atlas/changes.html)** – what changed, night by night, with feeds and a ☆ watch list.
 - **[Search](https://emkay.ai/atlas/search.html)** – a message, a repo, a setting or a word.
+- **[Data for other tools](https://emkay.ai/atlas/api/index.json)** – the atlas as JSON every night, README
+  badges for each repo, and [ovos-prospector](https://github.com/emkay-voice/ovos-prospector): a library, a
+  command and an MCP server, so your AI assistant can ask the atlas and Klondike too.
 
 ## Read more
 

@@ -54,9 +54,15 @@ Of the {{messages}} messages, {{described_msgs}} have a description tonight.
 
 OpenVoiceOS is moving its messages from the Mycroft-era names (`speak`,
 `recognizer_loop:utterance`) to `ovos.*` names (`ovos.utterance.speak`, `ovos.utterance.handle`).
-While that goes on, `ovos-bus-client` sends a message under both names, so a skill that sends
-`speak` is heard by an `ovos-audio` that listens for `ovos.utterance.speak`. The atlas does the
-same: a message's page says its other name, and who sends and hears it counts both.
+The bridge between them is `ovos-bus-client` 2.x with ovos-spec-tools: it sends a message under
+both names, and runs a handler that hears both only once. The atlas reads which channels have the
+bridge from their pins. Where it isn't, a message is heard only by the name it was sent with.
+
+A message's page says its other name, and who sends and hears it counts both. A repo's page says,
+for each pair, whether the repo uses the old name, both or only the new one, and whether that is
+ready. Until stable has the bridge, ready means hearing both names and sending the old one: that
+works on every channel, and the bridge sends the `ovos.*` name where it is. A repo that needs
+ovos-spec-tools is installed only where the bridge is, so for it ready means the `ovos.*` names.
 
 ## What the code can't say
 
@@ -147,7 +153,7 @@ side by side and who takes the sentence on each.
 A card at the top shows the repo at a glance. Each tile leads to the section that says more:
 
 - its Health and ovos-spec-lint
-- the old names it still has to move
+- whether its message names are ready for the `ovos.*` names
 - whether it has a `docs/bus.yaml`
 - whether other skills share its sentences
 - its languages
@@ -160,8 +166,8 @@ A card at the top shows the repo at a glance. Each tile leads to the section tha
 nothing is installed. Code on `main` often needs newer libraries than stable has, so that is shown as
 waiting, not as an error.
 
-**Moving to the ovos.\* names** lists the Mycroft-era names it still sends or hears, with their new
-names from ovos-spec-tools' migration map.
+**The ovos.\* names** lists each message it sends or hears that has a Mycroft-era and an `ovos.*`
+name (ovos-spec-tools' migration map): which of them it uses, and whether that is ready or what to change.
 
 **What you can say to it** unfolds each English intent into its sentences. When another skill has the
 very same sentence, it names the skill. Slots count as alike, and sentences with fewer than two real
@@ -184,7 +190,7 @@ version in today's code, that shows whether the code is released or waits for a 
 - intents in different skills that match the same sentence
 - what each OVOS channel installs, and what is *held back* (the range lets today's version in, but its
   requirements don't fit the channel's pins, so pip takes an older release) or *ahead*
-- how far each OpenVoiceOS specification has come from the Mycroft-era names
+- for each OpenVoiceOS specification, the repos whose message names are ready and those with something to change
 - message data keys that don't match their description
 - how much of the skills each language covers
 - the numbers night by night
